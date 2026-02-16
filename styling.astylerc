@@ -1,0 +1,27 @@
+# Brace Style
+--style=attach # -A2
+# Tabs
+--indent=force-tab=4 # -T4
+# Brace Modifiers
+--attach-namespaces # -xn
+--attach-classes # -xc
+--attach-closing-while # -xV
+# Indentation
+--indent-classes # -C
+--indent-switches # -S
+--indent-namespaces # -N
+--indent-labels # -L
+--indent-col1-comments # -Y
+# Padding
+-fpxgHU # Parentheses
+-xeE # Empty lines
+--pad-include
+--unpad-brackets
+--squeeze-lines=1
+--squeeze-ws
+--align-pointer=type #-k1
+# Other Formatting
+-xfxh # Return Types
+--close-templates # -xy
+--remove-braces
+--keep-one-line-statements
